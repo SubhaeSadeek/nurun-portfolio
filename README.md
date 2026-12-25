@@ -1,6 +1,6 @@
 # Welcome to my Portfolio Repo
 
-Live Link: [My Portfolio](https://nurun-portfolio/vercel.app/)
+Live Link: [My Portfolio](https://nurun-portfolio.vercel.app/)
 
 ## Deploy on Vercel
 
