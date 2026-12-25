@@ -18,13 +18,14 @@ export default function Hero() {
 
               <div className="relative w-full h-full rounded-full overflow-hidden border-8 border-base-100 shadow-xl">
                 <Image
-                  src="/profile.png"
-                  alt="Nurun Nabi"
-                  fill
-                  priority
-                  className="object-cover"
-                  sizes="(max-width: 768px) 288px, 384px"
-                />
+  src="https://i.ibb.co.com/3YRWfKPF/noot-The-Dev.jpg"
+  alt="Nurun Nabi"
+  fill
+  priority
+  className="object-cover"
+  sizes="(max-width: 768px) 288px, 384px"
+/>
+
               </div>
             </div>
           </div>
@@ -68,7 +69,7 @@ export default function Hero() {
             {/* Social Links */}
             <div className="flex justify-center lg:justify-start gap-5 mt-10">
               <Link
-                href="https://github.com/"
+                href="https://github.com/SubhaeSadeek/"
                 target="_blank"
                 className="link link-hover font-medium"
               >
@@ -76,7 +77,7 @@ export default function Hero() {
               </Link>
 
               <Link
-                href="https://linkedin.com/"
+                href="https://linkedin.com/in/nn-nurunnabi/"
                 target="_blank"
                 className="link link-hover font-medium"
               >
